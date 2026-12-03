@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>生物信息学项目集</title>
+    <meta
+      name="description"
+      content="生物信息学项目集：单细胞、转录组、变异检测、宏基因组与机器学习在组学中的应用。"
+    />
+    <meta name="color-scheme" content="dark light" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0d12'/%3E%3Cpath d='M11 7c10 4.5 0 13.5 10 18M21 7c-10 4.5 0 13.5-10 18' stroke='%234ec9a5' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <!-- ================= 头部 ================= -->
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#/">
+          <span class="brand-mark mono">~/</span>
+          <span id="brand-name">Bioinfo</span>
+          <span class="brand-sub mono" id="brand-sub"></span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="#projects">项目</a>
+          <a href="#skills">技能</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题"></button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= 首页视图 ================= -->
+      <div id="home-view">
+        <!-- Hero -->
+        <section class="hero wrap" aria-labelledby="hero-title">
+          <div class="hero-text">
+            <p class="eyebrow mono" id="hero-eyebrow">Bioinformatics</p>
+            <h1 id="hero-title"></h1>
+            <p class="hero-lead" id="hero-lead"></p>
+            <ul class="hero-focus" id="hero-focus"></ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">浏览项目</a>
+              <a class="btn" id="hero-cv" href="#" hidden>下载简历 / CV</a>
+            </div>
+          </div>
+          <div class="hero-term" id="hero-term" aria-label="个人概览终端"></div>
+        </section>
+
+        <!-- 项目 -->
+        <section class="section wrap" id="projects" aria-labelledby="projects-title">
+          <div class="section-head">
+            <span class="section-idx mono">01</span>
+            <h2 id="projects-title">项目</h2>
+            <span class="section-sub mono">selected projects</span>
+          </div>
+
+          <div class="toolbar">
+            <div class="chips" id="filter-chips" role="group" aria-label="按方向筛选"></div>
+          </div>
+
+          <div class="list-bar">
+            <p class="result-count mono" id="result-count"></p>
+            <label class="search">
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <circle cx="10.5" cy="10.5" r="6.5" />
+                  <path d="M15.5 15.5L21 21" />
+                </svg>
+              </span>
+              <input id="search" type="search" placeholder="搜索项目 / 工具 / 关键词，按 / 聚焦" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="grid" id="project-grid"></div>
+          <p class="empty" id="empty-state" hidden>没有匹配的项目，试试换个关键词或点「全部」。</p>
+        </section>
+
+        <!-- 技能 -->
+        <section class="section wrap" id="skills" aria-labelledby="skills-title">
+          <div class="section-head">
+            <span class="section-idx mono">02</span>
+            <h2 id="skills-title">技能</h2>
+            <span class="section-sub mono">toolchain</span>
+          </div>
+          <div class="skills" id="skills-list"></div>
+        </section>
+
+        <!-- 关于 -->
+        <section class="section wrap" id="about" aria-labelledby="about-title">
+          <div class="section-head">
+            <span class="section-idx mono">03</span>
+            <h2 id="about-title">关于</h2>
+            <span class="section-sub mono">background</span>
+          </div>
+          <div class="about-grid">
+            <div class="prose" id="about-text"></div>
+            <div class="timeline" id="timeline"></div>
+          </div>
+          <div class="pubs" id="pubs" hidden></div>
+          <div class="awards" id="awards"></div>
+        </section>
+
+        <!-- 联系 -->
+        <section class="section wrap" id="contact" aria-labelledby="contact-title">
+          <div class="section-head">
+            <span class="section-idx mono">04</span>
+            <h2 id="contact-title">联系</h2>
+            <span class="section-sub mono">contact</span>
+          </div>
+          <div class="contact-grid" id="contact-list"></div>
+        </section>
+      </div>
+
+      <!-- ================= 项目详情视图 ================= -->
+      <article id="project-view" class="detail" hidden></article>
+    </main>
+
+    <!-- ================= 页脚 ================= -->
+    <footer class="site-footer wrap">
+      <div class="footer-inner">
+        <span>© <span id="year"></span> <span id="footer-name"></span></span>
+        <span id="footer-note"></span>
+        <span class="footer-sep">Built with HTML / CSS / JS</span>
+      </div>
+    </footer>
+
+    <button class="to-top" id="to-top" type="button" aria-label="回到顶部">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- 数据 → 逻辑 -->
+    <script src="assets/js/data/profile.js"></script>
+    <script src="assets/js/data/projects.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
