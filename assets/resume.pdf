@@ -1,0 +1,55 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1522 >>
+stream
+BT /F2 22 Tf 1 0 0 1 56 760 Tm (LI MO) Tj ET
+BT /F1 11 Tf 1 0 0 1 56 738 Tm (Bioinformatics / Computational Biology) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 722 Tm (SAMPLE RESUME - PLACEHOLDER FILE) Tj ET
+0.82 0.82 0.82 RG 0.8 w 56 710 m 540 710 l S
+BT /F1 11 Tf 1 0 0 1 56 678 Tm (This PDF is a placeholder used to test the "Download CV" button.) Tj ET
+BT /F1 11 Tf 1 0 0 1 56 658 Tm (Replace it with your real resume and keep the same file name:) Tj ET
+BT /F2 11 Tf 1 0 0 1 72 638 Tm (assets/resume.pdf) Tj ET
+BT /F2 12 Tf 1 0 0 1 56 598 Tm (Why the name matters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 578 Tm (profile.js points cv to "assets/resume.pdf". Keep that file name and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 561 Tm (button keeps working; if you use another name, update profile.js.) Tj ET
+BT /F2 12 Tf 1 0 0 1 56 521 Tm (What usually belongs on a bioinformatics resume) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 497 Tm (- Education: degree, major, GPA, thesis topic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 479 Tm (- Research and project experience with concrete numbers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 461 Tm (- Skills: languages, pipelines, tools, statistical methods) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 443 Tm (- Publications, awards, internships) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 425 Tm (- Contact: email, GitHub, ORCID) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 380 Tm (Delete this page once your own resume is in place.) Tj ET
+0.82 0.82 0.82 RG 0.8 w 56 360 m 540 360 l S
+BT /F1 9 Tf 1 0 0 1 56 342 Tm (Generated as a test artifact, not a real CV.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000263 00000 n 
+0000001837 00000 n 
+0000001934 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2036
+%%EOF
